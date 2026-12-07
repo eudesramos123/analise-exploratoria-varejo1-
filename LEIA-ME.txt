@@ -1,0 +1,9 @@
+BASE DE DADOS INCLUÍDA
+
+O arquivo original Online Retail.xlsx está nesta pasta.
+Ele foi preservado sem alterações. O notebook cria cópias de trabalho em memória
+para realizar a limpeza e as análises.
+
+Não é necessário baixar novamente a base nem executar baixar_base.py.
+Fonte: UCI Machine Learning Repository — Online Retail.
+DOI: 10.24432/C5BW33.
