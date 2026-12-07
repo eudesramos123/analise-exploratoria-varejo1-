@@ -1,0 +1,12 @@
+COMO EXECUTAR O PROJETO
+
+1. Descompacte o projeto.
+2. Abra um terminal na pasta projeto_analise_varejo.
+3. Instale as dependências: pip install -r requirements.txt
+4. Abra o Jupyter Notebook ou JupyterLab.
+5. Abra notebooks/analise_exploratoria.ipynb.
+6. Selecione Kernel > Restart & Run All (Reiniciar e executar tudo).
+
+A base original já está incluída em dados/Online Retail.xlsx.
+Não altere a planilha original. O notebook realiza a limpeza em cópias de trabalho.
+O caminho da base é relativo à pasta raiz do projeto.
